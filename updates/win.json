@@ -1,0 +1,44 @@
+{
+ "version": "2.1.0",
+ "notes": "عرض التكرار في الترنيمات زي تسبحنا + مزامنة الترانيم مع تسبحنا 10.10.44",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.0.zip",
+ "size": 2845247,
+ "sha256": "53674fe38abc70d99ca7214195528ed67b6398fa2305faf0afea76cbc956cbe9",
+ "files": [
+  {
+   "path": "package.json",
+   "sha256": "15c48bbf3183b846c5a6bcc28ac09f7a949531c9144fe75c129777d51bad3396",
+   "size": 233
+  },
+  {
+   "path": "settings.html",
+   "sha256": "cea1d6b9290b3f541e568d9ef52ecfd2bf146e77d2b5c90ddcd0bb1f3343ae19",
+   "size": 22605
+  },
+  {
+   "path": "main.js",
+   "sha256": "17792c7c50ef963042a280cd7b031434ff0534d1589e9232b54b3ca1fbbf73d7",
+   "size": 8072
+  },
+  {
+   "path": "updater.js",
+   "sha256": "93dabbdd537d69031cc56ff447f09962d828030dc7deb3b484111983fd7f7fb2",
+   "size": 12254
+  },
+  {
+   "path": "preload.js",
+   "sha256": "6f5c03f58cc601f4e833a4ab9f7c7f027bad50e3a6503a825b494a20bf556488",
+   "size": 672
+  },
+  {
+   "path": "taranim.html",
+   "sha256": "c2d08388836a26b6764e40f8d74b55f03831ff9ed2449ef3a2f0cf2288a65989",
+   "size": 9618600
+  },
+  {
+   "path": "common.js",
+   "sha256": "90decbcb1dc8bbdb54d12ae34c0ffc76f53c571ad27d291eb9fb0114144dff7d",
+   "size": 15928
+  }
+ ]
+}
