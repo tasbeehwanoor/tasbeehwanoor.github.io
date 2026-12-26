@@ -1,9 +1,9 @@
 {
  "version": "2.1.1",
- "notes": "تظبيط ١٠ ترانيم: علامات التكرار بقت على سطور موجودة، وشيلت سطور الزيادة",
+ "notes": "تظبيط ١٠ ترانيم + تكبير خط العرض (A+) بقى يكبّر فعلاً",
  "url": "https://tasbeehwanoor.github.io/updates/update-2.1.1.zip",
- "size": 2845213,
- "sha256": "31ab21ab752c2aaa647b8b3d82718c1e208a04ba5889559732536abb6771fc54",
+ "size": 2845527,
+ "sha256": "43634104ebb25b30d4d5e0c4e2405650c0cec1f5bcb917a2ed4305358b8e5770",
  "files": [
   {
    "path": "package.json",
@@ -32,8 +32,8 @@
   },
   {
    "path": "taranim.html",
-   "sha256": "cb39cdd8dc9f54f8fdcf0f07aecdf5d573eb85367b05b2d82d7b9c9897a9cc19",
-   "size": 9618431
+   "sha256": "9c877d2fb9d65454c377d4ac0ca964ce9283b90448e933e58757610e60e3083b",
+   "size": 9619272
   },
   {
    "path": "common.js",
