@@ -1,9 +1,9 @@
 {
  "version": "2.1.1",
- "notes": "تظبيط ١٠ ترانيم + تكبير خط العرض (A+) بقى يكبّر فعلاً",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.1b.zip",
- "size": 2845527,
- "sha256": "43634104ebb25b30d4d5e0c4e2405650c0cec1f5bcb917a2ed4305358b8e5770",
+ "notes": "تظبيط ١٠ ترانيم + تكبير خط العرض بقى يكبّر فعلاً وبيّن الحجم الحقيقي",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.1c.zip",
+ "size": 2845550,
+ "sha256": "4bebbeb7e5b6e910176786545db5a7b54bb5505b655a6dec03299c4f97a63630",
  "files": [
   {
    "path": "package.json",
@@ -32,8 +32,8 @@
   },
   {
    "path": "taranim.html",
-   "sha256": "9c877d2fb9d65454c377d4ac0ca964ce9283b90448e933e58757610e60e3083b",
-   "size": 9619272
+   "sha256": "f3bff489aa85f601fb55a967a0268472b3bb7098ad9b5aff761ba094683fb9c7",
+   "size": 9619293
   },
   {
    "path": "common.js",
