@@ -1,13 +1,13 @@
 {
- "version": "2.1.0",
- "notes": "عرض التكرار في الترنيمات زي تسبحنا + مزامنة الترانيم مع تسبحنا 10.10.44",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.0.zip",
- "size": 2845247,
- "sha256": "53674fe38abc70d99ca7214195528ed67b6398fa2305faf0afea76cbc956cbe9",
+ "version": "2.1.1",
+ "notes": "تظبيط ١٠ ترانيم: علامات التكرار بقت على سطور موجودة، وشيلت سطور الزيادة",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.1.zip",
+ "size": 2845213,
+ "sha256": "31ab21ab752c2aaa647b8b3d82718c1e208a04ba5889559732536abb6771fc54",
  "files": [
   {
    "path": "package.json",
-   "sha256": "15c48bbf3183b846c5a6bcc28ac09f7a949531c9144fe75c129777d51bad3396",
+   "sha256": "2eae90fd25920cd6ced633f9ba1555e65faefed749909e614ed063a4f5c6c708",
    "size": 233
   },
   {
@@ -32,8 +32,8 @@
   },
   {
    "path": "taranim.html",
-   "sha256": "c2d08388836a26b6764e40f8d74b55f03831ff9ed2449ef3a2f0cf2288a65989",
-   "size": 9618600
+   "sha256": "cb39cdd8dc9f54f8fdcf0f07aecdf5d573eb85367b05b2d82d7b9c9897a9cc19",
+   "size": 9618431
   },
   {
    "path": "common.js",
