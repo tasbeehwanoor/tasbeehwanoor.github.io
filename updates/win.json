@@ -1,13 +1,13 @@
 {
- "version": "2.1.1",
- "notes": "علامة التكرار (2) بقت تظهر في العرض زي تسبيحنا · تظبيط ١٠ ترانيم · تكبير الخط بقى يبان بالحجم الحقيقي",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.1d.zip",
- "size": 2844769,
- "sha256": "1aef87f07f04af418c4bb7f34ada8a0d2861c193c5e35d1ff8d78d77b4348aee",
+ "version": "2.1.2",
+ "notes": "علامة التكرار في العرض زي تسبيحنا: (1) في أول السطر و2) في آخره، والكلام مش بيتكرر · تظبيط ١٠ ترانيم · تكبير الخط بيّن الحجم الحقيقي",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.2.zip",
+ "size": 2845488,
+ "sha256": "da5de7b1f1e33605d828de419af713d62b492750e9feef4396af3d51f3a07295",
  "files": [
   {
    "path": "package.json",
-   "sha256": "2eae90fd25920cd6ced633f9ba1555e65faefed749909e614ed063a4f5c6c708",
+   "sha256": "93f0274ee49a5a495e4cfb61df4bfadc89dc5b94af0863fdec1a6de02921e1e7",
    "size": 233
   },
   {
@@ -32,8 +32,8 @@
   },
   {
    "path": "taranim.html",
-   "sha256": "69140d7b50c70f2dc9321ec7503857a2261f2329eb2ab6b374a5ca75937d7bfb",
-   "size": 9626295
+   "sha256": "90d7e57954683da965e55681df8d01dd931a6ee0d498ed1f14a6613a27d58402",
+   "size": 9628381
   },
   {
    "path": "common.js",
