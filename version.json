@@ -1,9 +1,9 @@
 {
  "android": {
-  "version": "2.0.43",
-  "url": "https://github.com/tasbeehwanoor/tasbeehwanoor.github.io/releases/latest/download/TasbeehWaNoor-2.0.43.apk",
-  "sha256": "04ff0f6d355a254efdd12b81a3375d929b067dfb3f79f83385eb00cb368e155f",
-  "size": 12186677
+  "version": "2.0.42",
+  "url": "https://github.com/tasbeehwanoor/tasbeehwanoor.github.io/releases/latest/download/TasbeehWaNoor-2.0.42.apk",
+  "sha256": "c0db2bb77b9cc5a45fdd71ae085cb50b335a5a8349b5f96f4b49fc479452061f",
+  "size": 12182581
  },
  "windows": {
   "version": "2.1.4",
