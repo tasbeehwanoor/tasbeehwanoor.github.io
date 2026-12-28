@@ -1,19 +1,19 @@
 {
- "version": "2.1.5",
- "notes": "في العرض: عدد الأعداد في الإصحاح (متى ١٢ · ٤/٥٠) في شريط المرجع فوق، وعدد أجزاء الترنيمة (٣/٨) جنب عنوانها",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.5.zip",
- "size": 2996294,
- "sha256": "93fb903353a25da7d3b50b7b6fd7fdde841db95160c471b2f787591f1982c1f4",
+ "version": "2.1.6",
+ "notes": "قائمة الكتاب: اختيار السفر يعرض الإصحاحات، واختيار الإصحاح يعرض أعداد الإصحاح لوحدها — والضغط على العدد يفتح الإصحاح عليه",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.6.zip",
+ "size": 2996335,
+ "sha256": "7d7f08a6641b9a61c72f8552ade0557fd35300f3c70ae0fca00376e978f3aec0",
  "files": [
   {
    "path": "package.json",
-   "sha256": "cd17c607a4b3ec1c9b319f3f32355ccc12668e6ce647e086d2af33aef859b58b",
+   "sha256": "591d9f067b4ba498e288c39aee430d399897fe2e4aedeee4ae111b8ab4a66352",
    "size": 233
   },
   {
    "path": "bible.html",
-   "sha256": "3cdd7c50085035eb073028f1b3b794fc16aa6a5a8db06ec10033ee97525454fa",
-   "size": 89651
+   "sha256": "f69bc526788acf06cf94ff6492b76104f783bfcd5b5e5c99e4f019c4aec373bd",
+   "size": 89872
   },
   {
    "path": "taranim.html",
