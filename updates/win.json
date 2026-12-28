@@ -1,44 +1,29 @@
 {
- "version": "2.1.4",
- "notes": "علامة التكرار بقت (2) بأقواس على الطرفين في العرض والقارئ · (1) في أول السطر المتكرر · تظبيط ١٠ ترانيم · تكبير الخط بيّن الحجم الحقيقي",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.4.zip",
- "size": 2845535,
- "sha256": "81b49a3ceea98949b6ed1ffbdb9e9fba508487f3455c15bd98b2b44cb48f9e5b",
+ "version": "2.1.5",
+ "notes": "في العرض: عدد الأعداد في الإصحاح (متى ١٢ · ٤/٥٠) في شريط المرجع فوق، وعدد أجزاء الترنيمة (٣/٨) جنب عنوانها",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.5.zip",
+ "size": 2996294,
+ "sha256": "93fb903353a25da7d3b50b7b6fd7fdde841db95160c471b2f787591f1982c1f4",
  "files": [
   {
    "path": "package.json",
-   "sha256": "fd74f0f117b087e636464fa0d7cb7b94724928ccaf86a219972755d46fe6b901",
+   "sha256": "cd17c607a4b3ec1c9b319f3f32355ccc12668e6ce647e086d2af33aef859b58b",
    "size": 233
   },
   {
-   "path": "settings.html",
-   "sha256": "cea1d6b9290b3f541e568d9ef52ecfd2bf146e77d2b5c90ddcd0bb1f3343ae19",
-   "size": 22605
-  },
-  {
-   "path": "main.js",
-   "sha256": "17792c7c50ef963042a280cd7b031434ff0534d1589e9232b54b3ca1fbbf73d7",
-   "size": 8072
-  },
-  {
-   "path": "updater.js",
-   "sha256": "93dabbdd537d69031cc56ff447f09962d828030dc7deb3b484111983fd7f7fb2",
-   "size": 12254
-  },
-  {
-   "path": "preload.js",
-   "sha256": "6f5c03f58cc601f4e833a4ab9f7c7f027bad50e3a6503a825b494a20bf556488",
-   "size": 672
+   "path": "bible.html",
+   "sha256": "3cdd7c50085035eb073028f1b3b794fc16aa6a5a8db06ec10033ee97525454fa",
+   "size": 89651
   },
   {
    "path": "taranim.html",
-   "sha256": "32c7f29467182a4cdddacc28c6af68beb7deff3e0e727b7ca123a7a0a90f8550",
-   "size": 9628460
+   "sha256": "050714eb963d94856aa3a47266bc3a056b000ff6bc24e77686b064ca56fd00cc",
+   "size": 9629947
   },
   {
-   "path": "common.js",
-   "sha256": "90decbcb1dc8bbdb54d12ae34c0ffc76f53c571ad27d291eb9fb0114144dff7d",
-   "size": 15928
+   "path": "hymns.html",
+   "sha256": "1f5f76569f66ceaa52e4898e9a2216cebce8c9505c317b98ae51a8cf3bbdce3f",
+   "size": 567063
   }
  ]
 }
