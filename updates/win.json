@@ -1,19 +1,19 @@
 {
- "version": "2.1.6",
- "notes": "قائمة الكتاب: اختيار السفر يعرض الإصحاحات، واختيار الإصحاح يعرض أعداد الإصحاح لوحدها — والضغط على العدد يفتح الإصحاح عليه",
- "url": "https://tasbeehwanoor.github.io/updates/update-2.1.6.zip",
- "size": 2996335,
- "sha256": "7d7f08a6641b9a61c72f8552ade0557fd35300f3c70ae0fca00376e978f3aec0",
+ "version": "2.1.9",
+ "notes": "صفحة الأسفار بقت شاشة واحدة بثلاث أعمدة زي قائمة Alt+B: الأسفار · الإصحاحات · الأعداد والنص",
+ "url": "https://tasbeehwanoor.github.io/updates/update-2.1.9.zip",
+ "size": 2997854,
+ "sha256": "44a7716999fc1f0c431f234efb6b166f3e02cefceed973ecf7001e61aefe728f",
  "files": [
   {
    "path": "package.json",
-   "sha256": "591d9f067b4ba498e288c39aee430d399897fe2e4aedeee4ae111b8ab4a66352",
+   "sha256": "44ae6d02cdf9c17e1a26b2db96a14241ff73c2c771cc25cc34d4bae455809a80",
    "size": 233
   },
   {
    "path": "bible.html",
-   "sha256": "f69bc526788acf06cf94ff6492b76104f783bfcd5b5e5c99e4f019c4aec373bd",
-   "size": 89872
+   "sha256": "000483c8751f6c75af3e18c0fcf72b7b5e8b8c6d4041387693de5ad28f5b7991",
+   "size": 98260
   },
   {
    "path": "taranim.html",
